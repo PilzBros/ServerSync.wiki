@@ -5,7 +5,7 @@ ServerSync allows you to sync data from your supported plugins across all of you
 * [Installation and Configuration Guide] (https://github.com/austinpilz/ServerSync/wiki/Setup-Guide)
 
 ##Plugin Information
-* Feature Guide
-* Commands
-* Permissions
-* Dependencies / Requirements
+* Feature Guide (Coming Soon!)
+* [Commands] (https://github.com/austinpilz/ServerSync/wiki/Commands)
+* [Permissions] (https://github.com/austinpilz/ServerSync/wiki/Permissions)
+* [Supported Plugins] (https://github.com/austinpilz/ServerSync/wiki/Supported-Plugins)
