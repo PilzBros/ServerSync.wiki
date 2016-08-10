@@ -11,4 +11,4 @@ ServerSync allows you to sync data from your supported plugins across all of you
 * [Permissions] (https://github.com/austinpilz/ServerSync/wiki/Permissions)
 * [Supported Plugins] (https://github.com/austinpilz/ServerSync/wiki/Supported-Plugins)
 
-**Note:** ServerSync Bukkit/Spigot works in conjunction with and requires ServerSync Bungeecord in order to sync your data across servers. Please yes sure to read into the ServerSync Bungeecord information / setup.
+**Note:** ServerSync Bukkit/Spigot works in conjunction with and requires ServerSync Bungeecord in order to sync your data across servers. Please be sure to read into the [ServerSync Bungeecord] (http://serversyncbungeecord.austinpilz.com) information / setup.
