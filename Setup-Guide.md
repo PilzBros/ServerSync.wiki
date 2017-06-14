@@ -24,7 +24,7 @@ Once you've placed the JAR into the folder, completely restart your server.
 If you want to exclude a server from having data synced to/from it, do not install the plugin on that server. The other servers with the plugin installed with continue to sync data just fine.
 
 # Detection
-Wether you've setup the Bungeecord Hub plugin before installing ServerSync on all of your node servers OR set it up after - The Bukkit/Spigot servers with ServerSync installed will automatically detect and connect to the Bungeecord Hub and associate themselves. There's no configuration necessary.
+Whether you've setup the Bungeecord Hub plugin before installing ServerSync on all of your node servers OR set it up after - The Bukkit/Spigot servers with ServerSync installed will automatically detect and connect to the Bungeecord Hub and associate themselves. There's no configuration necessary.
 
 If you haven't read the 'Things to Know' section above, please do so. **A player must be connected to the server you just installed ServerSync on in order for it to associate itself with the Bungeecord Hub**!
 
