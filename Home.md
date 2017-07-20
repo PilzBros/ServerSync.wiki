@@ -15,4 +15,4 @@ ServerSync allows you to sync data from your supported plugins across all of you
 * [ServerSync Spigot Page](https://www.spigotmc.org/resources/serversync.14931/)
 * [ServerSync Bungeecord](https://www.spigotmc.org/resources/serversync-bungeecord.14904/)
 
-**Note:** ServerSync Bukkit/Spigot works in conjunction with and requires ServerSync Bungeecord in order to sync your data across servers. Please be sure to read into the [ServerSync Bungeecord(https://www.spigotmc.org/resources/serversync-bungeecord.14904/) information / setup.
+**Note:** ServerSync Bukkit/Spigot works in conjunction with and requires ServerSync Bungeecord in order to sync your data across servers. Please be sure to read into the [ServerSync Bungeecord](https://www.spigotmc.org/resources/serversync-bungeecord.14904/) information / setup.
